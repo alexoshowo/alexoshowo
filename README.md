@@ -10,14 +10,12 @@ Some tools i use
 
 **Design**: Figma, Affinity
 
-**Code editor**: JetBrains IDEs, Zed/Sublime, Neovim.
 
 **Studying**:</br>
-PHP(How ironic)</br>
-.net</br>
-Software Architecture</br>
+idk
 
 
+I AM NOT A PROGRAMMER
 
 
 
