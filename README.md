@@ -3,7 +3,7 @@
 
 
 #
-Somewhat Designer and Computer Science student at Vynnitsa National Technical University<br>
+Somewhat Designer and Computer Science student at Vinnitsia National Technical University<br>
 
 
 Some tools i use
