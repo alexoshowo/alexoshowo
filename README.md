@@ -15,7 +15,6 @@ Some tools i use
 idk
 
 
-I AM NOT A PROGRAMMER
 
 
 
